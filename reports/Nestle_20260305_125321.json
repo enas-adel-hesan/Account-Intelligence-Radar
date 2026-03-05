@@ -1,0 +1,21 @@
+{
+  "company": "Nestle",
+  "generated_at": "2026-03-05T12:53:21.793124",
+  "intelligence": {
+    "company_name": [
+      "Nestlé"
+    ],
+    "year_founded": "1867",
+    "industry": "Food and Beverage",
+    "headquarters": "Vevey, Switzerland",
+    "website_url": "https://www.nestle.com",
+    "revenue": "",
+    "ceo_founder": "Henri Nestlé",
+    "investors": ""
+  },
+  "evidence_sources": [
+    "https://www.nestle.com",
+    "https://www.nestle-mena.com/en/aboutus/history/meet-our-founder-henri-nestle",
+    "https://www.nestleusa.com"
+  ]
+}
